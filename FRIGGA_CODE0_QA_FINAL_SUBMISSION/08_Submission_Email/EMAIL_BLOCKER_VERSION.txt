@@ -1,0 +1,58 @@
+To: career@frigga.cloud
+Subject: Practical Assessment Submission – Software Test Engineer Intern | Mohammed Yasin Shaik
+
+Dear Arushi,
+
+Please find my Task 2 practical assessment submission for the Software Test Engineer Intern role below.
+
+Submission Links
+- Google Drive Folder (documents and evidence): [INSERT_DRIVE_LINK]
+- Test Cases Sheet (31 test cases): [INSERT_SHEET_LINK]
+
+Repository Under Test
+- https://github.com/expressjs/express (branch: master, commit: 43fca52d, Express 5.3.0)
+- The ground truth used by the suite was independently verified against this exact commit:
+  lib/ has 6 files and no lib/router/; "router": "^2.2.0" at package.json:57;
+  require('router') at lib/express.js:19 and lib/application.js:26;
+  this.router.handle(req, res, done) at lib/application.js:177;
+  createQuantumRouter: 0 matches.
+
+Execution Summary
+- Code0 (frigga.code0 2.3.5) was installed, activated and authenticated in VS Code 1.151.1 in my test environment.
+- Test cases executed: 0 of 31
+- PASS: 0   FAIL: 0   BLOCKED: 3   NOT RUN: 28
+- Confirmed defects: 0
+
+Blocker
+Code0 could not answer prompts about the repository in my environment. My Frigga
+account is not yet attached to an organisation with repository access ("Your
+account is not part of an organisation yet"), so the shared repository graph was
+unavailable, and the extension did not load in folder windows under VS Code
+Server (web), so a local checkout could not be attached to the chat either.
+All 31 prompts are prepared and ready to run. No result was recorded that was
+not genuinely observed, and no test is reported as passed without execution.
+
+Observation for the Code0 team
+The organisation gate is shown as an informational dialog without an in-product
+way to request access or a link to an administrator/support flow; the repository
+"+" action simply returns to the previous view. Clearer guidance at that point
+would help new users.
+
+What Is Included
+- Test Plan & Environment report
+- 31 Test Cases (TC-001 to TC-031) with honest statuses and reasons
+- Scenario Coverage Matrix
+- Bug register (0 confirmed defects) and Evidence Index
+- 5 Code0 Workflow Reflections (preserved incomplete rather than fictionalised)
+- Final QA report
+
+I would be glad to complete the live run and share the full evidence if
+repository access can be provisioned for my account, or to walk through the
+prepared suite as it stands.
+
+Thank you for the opportunity to evaluate Code0.
+
+Best regards,
+Mohammed Yasin Shaik
+shaikyasin.dev@gmail.com
++91 7095288146

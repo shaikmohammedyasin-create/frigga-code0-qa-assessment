@@ -1,0 +1,48 @@
+To: career@frigga.cloud
+Subject: Practical Assessment Submission – Software Test Engineer Intern | Mohammed Yasin Shaik
+
+Dear Arushi,
+
+Please find my Task 2 practical assessment submission for the Software Test
+Engineer Intern role below.
+
+Submission Links
+- Google Drive Folder (documents, reports and screenshots): [INSERT_DRIVE_LINK]
+- Test Cases Sheet (31 test cases): [INSERT_SHEET_LINK]
+
+Repository Under Test
+- https://github.com/expressjs/express (branch: master, commit: 43fca52d, Express 5.3.0, Node 18+)
+
+Execution Summary
+- Environment: [OS_VERSION], VS Code [VSCODE_VERSION], Code0 frigga.code0 [CODE0_VERSION]
+- Test cases executed: [EXECUTED_COUNT]/31
+- PASS: [PASS_COUNT]   FAIL: [FAIL_COUNT]   BLOCKED: [BLOCKED_COUNT]   NOT RUN: [NOT_RUN_COUNT]
+- Pass rate: [PASS_RATE]
+- Confirmed defects: [CONFIRMED_DEFECT_COUNT]
+- Usability improvements: [UX_COUNT]   Feature requests: [FR_COUNT]
+
+Findings Highlight
+- [TOP_FINDING_1]
+- [TOP_FINDING_2]
+- [TOP_FINDING_3]
+
+What Is Included in the Folder
+- Test Plan & Environment specification (scope, entry/exit criteria, severity and
+  priority matrix, issue taxonomy, recorded runtime environment)
+- 31 Test Cases (TC-001 through TC-031) covering installation, indexing, code
+  explanation, multi-file reasoning, hallucination/grounding traps, edit safety,
+  offline resilience, performance and usability
+- Scenario Coverage Matrix mapping all 31 unique test cases to the evaluation areas
+- Defect Report, Usability Improvement and Feature Request register with
+  reproduction steps, environment and impact analysis
+- Screenshots and terminal verification evidence for the priority scenarios
+- 5 Code0 Workflow Reflections with objectives, exact prompts, observed
+  responses, independent verification and recommendations
+
+Thank you for the opportunity to evaluate Code0. I would be glad to walk through
+any test case, finding or verification note during the next stage.
+
+Best regards,
+Mohammed Yasin Shaik
+shaikyasin.dev@gmail.com
++91 7095288146
