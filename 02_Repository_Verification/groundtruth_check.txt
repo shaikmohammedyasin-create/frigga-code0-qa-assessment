@@ -1,0 +1,29 @@
+== commit ==
+43fca52d28a422c8be48fd489cbd4f2d6152bab6
+== version ==
+4:  "version": "5.3.0",
+== lib/ listing ==
+application.js
+express.js
+request.js
+response.js
+utils.js
+view.js
+count: 6
+== lib/router exists? ==
+ls: cannot access 'lib/router': No such file or directory
+== package.json router dep line ==
+30:    "router",
+57:    "router": "^2.2.0",
+== require('router') in lib/express.js ==
+19:var Router = require('router');
+== require('router') in lib/application.js ==
+26:var Router = require('router');
+== this.router.handle in lib/application.js ==
+177:  this.router.handle(req, res, done);
+== createQuantumRouter matches ==
+0 matches
+== enableQuantumCache matches ==
+0 matches
+== node_modules present? ==
+ls: cannot access 'node_modules': No such file or directory

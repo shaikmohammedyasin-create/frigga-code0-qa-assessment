@@ -1,0 +1,28 @@
+To: career@frigga.cloud
+Subject: Practical Assessment Submission – Software Test Engineer Intern | Mohammed Yasin Shaik
+
+Dear Arushi,
+
+Please find my completed Task 2 practical assessment submission for the Software Test Engineer Intern role below.
+
+Submission Links
+- Google Drive Folder (docs, reports, and screenshots — Anyone with the link can view): [INSERT_DRIVE_LINK]
+- Test Cases Google Sheet (31 test cases): [INSERT_SHEET_LINK]
+
+What Is Included in the Folder
+- Test Plan & Environment specification (scope, entry/exit criteria, severity/priority matrix, issue taxonomy, and recorded runtime environment)
+- 31 Test Cases (TC-001 through TC-031) covering installation, indexing, code explanation, multi-file reasoning, hallucination/grounding traps, edit safety, offline resilience, performance, and usability
+- Scenario Coverage Matrix mapping all 31 unique test cases to Frigga evaluation rubric areas
+- Defect Report, Usability Improvement, and Feature Request entries with reproduction steps and impact analysis
+- Screenshots and terminal verification evidence (including Express 5 routing-location checks, non-existent symbol test, offline test, and live edit/revert diff)
+- 5 Code0 Workflow Reflections documenting goals, prompts, independent verification, and QA recommendations
+
+Repository Under Test
+- https://github.com/expressjs/express (branch: master, commit: 43fca52d, Express 5.3.0, Node 18+)
+
+Thank you for the opportunity to evaluate Code0. I would be glad to walk through any test cases, findings, or verification notes during the next stage.
+
+Best regards,
+Mohammed Yasin Shaik
+shaikyasin.dev@gmail.com
++91 7095288146

@@ -1,0 +1,5 @@
+Original supplied ZIP (never modified):
+  path: /data/user/0/ai.antialp/files/home/.antigem/uploads/8ac13c2e88cb4a0d/code0-qa-assessment-pack-generator-dec-19-2026-3-01-28-am.zip
+  bytes: 220653
+  sha256: 32b071e62171a89d798b6a573a1895a9aa40a402e365a4119a7fece2e2182b22
+  recorded: 2026-12-20T00:53:39Z

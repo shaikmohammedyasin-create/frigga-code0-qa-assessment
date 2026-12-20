@@ -1,0 +1,11 @@
+# Third-party checkout used only for ground-truth verification.
+# Reproduce with:
+#   git clone https://github.com/expressjs/express.git
+#   cd express && git checkout 43fca52d28a422c8be48fd489cbd4f2d6152bab6
+02_Repository_Verification/express/
+
+# Node / build artifacts
+node_modules/
+dist/
+*.log
+.DS_Store

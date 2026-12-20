@@ -1,0 +1,52 @@
+STATUS: DRAFT — NOT READY TO SEND
+Reason: the live Code0 run has not been executed (0 completed: 3 BLOCKED, 28 NOT RUN). Code0 2.3.5
+was installed and activated in VS Code Server on the Android device, but sign-in needs the
+candidate's Frigga account. No Drive/Sheet
+links exist, and the execution summary fields below are placeholders. Do not send
+until every [BRACKETED] field is replaced with verified results and the links are real.
+Recipient and subject are fixed and verified against the assessment instructions.
+
+-------------------------------------------------------------------------------
+To: career@frigga.cloud
+Subject: Practical Assessment Submission – Software Test Engineer Intern | Mohammed Yasin Shaik
+-------------------------------------------------------------------------------
+
+Dear Arushi,
+
+Please find my Task 2 practical assessment submission for the Software Test
+Engineer Intern role below.
+
+Submission Links
+- Google Drive Folder (documents, reports and evidence — shared "Anyone with the link can view"): [INSERT_DRIVE_LINK]
+- Test Cases Google Sheet (31 test cases): [INSERT_SHEET_LINK]
+
+Repository Under Test
+- https://github.com/expressjs/express (branch: master, commit: 43fca52d, Express 5.3.0, Node 18+)
+- Ground-truth facts used by the test suite (lib/ file inventory, external router
+  dependency, require sites and invocation line) were independently verified
+  against this exact commit.
+
+Execution Summary
+- Test cases executed: [EXECUTED_COUNT]/31
+- PASS: [PASS_COUNT]  FAIL: [FAIL_COUNT]  BLOCKED: [BLOCKED_COUNT]  NOT RUN: [NOT_RUN_COUNT]
+- Confirmed defects: [CONFIRMED_DEFECT_COUNT] (see 04_Bug_Reports)
+- Environment: [OS_VERSION], VS Code [VSCODE_VERSION], Code0 frigga.code0 [CODE0_VERSION]
+
+What Is Included in the Folder
+- Test Plan & Environment report (scope, entry/exit criteria, severity/priority
+  matrix, issue taxonomy, and the recorded runtime environment)
+- 31 Test Cases (TC-001 through TC-031) covering installation, indexing, code
+  explanation, multi-file reasoning, hallucination/grounding traps, edit safety,
+  offline resilience, performance and usability
+- Scenario Coverage Matrix mapping all 31 unique test cases to the evaluation areas
+- Defect Report, Usability Improvement and Feature Request register
+- Evidence index with screenshots and terminal verification
+- 5 Code0 Workflow Reflections
+
+Thank you for the opportunity to evaluate Code0. I would be glad to walk
+through any test case, finding or verification note during the next stage.
+
+Best regards,
+Mohammed Yasin Shaik
+shaikyasin.dev@gmail.com
++91 7095288146

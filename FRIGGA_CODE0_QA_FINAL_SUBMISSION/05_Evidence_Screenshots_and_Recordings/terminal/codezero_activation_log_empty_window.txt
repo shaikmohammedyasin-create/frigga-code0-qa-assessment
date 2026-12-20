@@ -1,0 +1,23 @@
+01:13:26.368  build: 2.3.5+53 (944a9ce)
+01:13:27.113  update: check failed — Not signed in to CodeZero.
+01:13:27.681  first run: opened the panel and the sidebar
+01:13:27.681  startup: could not list the organisation's repositories — Not signed in to CodeZero.
+01:13:27.681  startup: the repository list is unavailable and no checkout is recorded here
+01:13:27.749  allowance: could not be read (Not signed in to CodeZero.) — not blocking
+01:13:27.996  files: Sign in to CodeZero to see your organisation's repositories. (Not signed in to CodeZero.)
+01:13:28.128  discovery: 1 local repositories (1 with a remote) in 131ms
+01:13:31.724  panel: ignored "requestCommitProvider" because no repository is open in this window
+01:13:31.728  auth: checking (accounts=https://ai.frigga.cloud identity=https://auth.frigga.cloud/api/v1/identity)
+01:13:31.734  panel: ignored "ready" because no repository is open in this window
+01:13:31.738  agent: could not list repositories (Not signed in to CodeZero.)
+01:13:31.791  auth: signedOut
+01:14:28.480  code0 telemetry: send failed (Not signed in to CodeZero.); 0 turn(s) held, retrying in 5s
+01:14:33.518  code0 telemetry: send failed (Not signed in to CodeZero.); 0 turn(s) held, retrying in 10s
+01:14:43.572  code0 telemetry: send failed (Not signed in to CodeZero.); 0 turn(s) held, retrying in 20s
+01:15:03.625  code0 telemetry: send failed (Not signed in to CodeZero.); 0 turn(s) held, retrying in 40s
+01:15:43.664  code0 telemetry: send failed (Not signed in to CodeZero.); 0 turn(s) held, retrying in 80s
+01:16:20.835  auth: checking (accounts=https://ai.frigga.cloud identity=https://auth.frigga.cloud/api/v1/identity)
+01:16:20.854  auth: signedOut
+01:16:20.856  allowance: could not be read (Not signed in to CodeZero.) — not blocking
+01:17:02.048  allowance: could not be read (Not signed in to CodeZero.) — not blocking
+01:17:03.727  code0 telemetry: send failed (Not signed in to CodeZero.); 0 turn(s) held, retrying in 160s

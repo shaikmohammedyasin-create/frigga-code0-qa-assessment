@@ -1,0 +1,11 @@
+--- /data/user/0/ai.antialp/files/home/projects/FRIGGA_CODE0_QA/00_Inputs/extracted_original/package.json	2026-12-20 00:36:56.000000000 +0530
++++ /data/user/0/ai.antialp/files/home/projects/FRIGGA_CODE0_QA/01_Generator_Validation/generator_staging_fixed/package.json	2026-12-20 06:14:18.000000000 +0530
+@@ -26,7 +26,7 @@
+     "@types/react": "^19.3.0",
+     "@types/react-dom": "^19.3.0",
+     "autoprefixer": "^10.4.21",
+-    "esbuild": "^0.25.0",
++    "esbuild": "^0.28.0",
+     "tailwindcss": "^4.3.3",
+     "tsx": "^4.21.0",
+     "typescript": "^7.0.2",

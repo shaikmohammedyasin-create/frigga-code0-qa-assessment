@@ -1,0 +1,44 @@
+PASS  Deliverable 01_Test_Plan_and_Environment.md non-empty  [9258 chars]
+PASS  Deliverable 02_Test_Cases_31.csv non-empty  [24517 chars]
+PASS  Deliverable 03_Scenario_Coverage_Matrix.md non-empty  [2647 chars]
+PASS  Deliverable 04_Bug_Report_Templates.md non-empty  [8174 chars]
+PASS  Deliverable 05_Code0_Workflow_Reflections.md non-empty  [4858 chars]
+PASS  Deliverable 06_Live_Run_Runbook.md non-empty  [6464 chars]
+PASS  Deliverable 07_Submission_Email_Draft.txt non-empty  [1645 chars]
+PASS  getDeliverableContent('01') matches 01_Test_Plan_and_Environment.md  [9258 chars]
+PASS  getDeliverableContent('02') matches 02_Test_Cases_31.csv  [24517 chars]
+PASS  getDeliverableContent('03') matches 03_Scenario_Coverage_Matrix.md  [2647 chars]
+PASS  getDeliverableContent('04') matches 04_Bug_Report_Templates.md  [8174 chars]
+PASS  getDeliverableContent('05') matches 05_Code0_Workflow_Reflections.md  [4858 chars]
+PASS  getDeliverableContent('06') matches 06_Live_Run_Runbook.md  [6464 chars]
+PASS  getDeliverableContent('07') matches 07_Submission_Email_Draft.txt  [1645 chars]
+PASS  CSV parses: 1 header + 31 data rows  [32 rows parsed]
+PASS  CSV header has 13 canonical columns  [TC_ID,Category,Title,Preconditions,Steps,Test_Data_or_Prompt,Expected_Result,Actual_Result,Status,Severity,Priority,Evidence_File,Notes]
+PASS  CSV every row has 13 fields  [13,13,13,13,13,13,13,13,13,13,13,13,13,13,13,13,13,13,13,13,13,13,13,13,13,13,13,13,13,13,13,13]
+PASS  CSV TC IDs unique  [31 unique]
+PASS  CSV contains exactly TC-001..TC-031  [TC-001,TC-002,TC-003,TC-004,TC-005,TC-006,TC-007,TC-008,TC-009,TC-010,TC-011,TC-012,TC-013,TC-014,TC-015,TC-016,TC-017,TC-018,TC-019,TC-020,TC-021,TC-022,TC-023,TC-024,TC-025,TC-026,TC-027,TC-028,TC-029,TC-030,TC-031]
+PASS  CSV statuses are all the unexecuted placeholder  [["[FILL AFTER LIVE CODE0 TEST]"]]
+PASS  Coverage: all 31 TCs mapped exactly once  [31 mappings / 31 unique]
+PASS  Coverage matrix doc lists every TC
+PASS  Coverage matrix doc has no unexecuted-status inflation
+PASS  Test plan preserves live-result placeholders  [9 placeholders]
+PASS  Reflections doc has 5 workflows, all response fields incomplete
+PASS  Email draft keeps exactly the 2 link placeholders
+PASS  Email draft has correct recipient and subject
+PASS  Runbook contains all 8 priority evidence filenames
+PASS  Self-audit: 31 unique test cases (TC-001 to TC-031)  [31 unique IDs found across 31 rows]
+PASS  Self-audit: Unfabricated live status baseline  [31 of 31 cases currently hold [FILL AFTER LIVE CODE0 TEST]]
+PASS  Self-audit: Express 5 router trap ground-truth citations  [Verified router ^2.2.0 (package.json:57), lib/express.js:19, lib/application.js:26, lib/application.js:177]
+PASS  Self-audit: TC-024 offline test & TC-030 marker revert  [TC-024 offline scenario and TC-030 // QA_MARKER_2026 edit+revert confirmed]
+PASS  Self-audit: Clean repository scope (no unrelated repo references)  [0 unrelated repository names detected across all 7 generated deliverables]
+PASS  Self-audit: Email draft submission URL placeholders  [Placeholders found: [INSERT_DRIVE_LINK], [INSERT_SHEET_LINK]]
+PASS  Generated 01_Test_Plan_and_Environment.md matches shipped pack copy
+PASS  Generated 02_Test_Cases_31.csv matches shipped pack copy
+PASS  Generated 03_Scenario_Coverage_Matrix.md matches shipped pack copy
+PASS  Generated 04_Bug_Report_Templates.md matches shipped pack copy
+PASS  Generated 05_Code0_Workflow_Reflections.md matches shipped pack copy
+PASS  Generated 06_Live_Run_Runbook.md matches shipped pack copy
+PASS  Generated 07_Submission_Email_Draft.txt matches shipped pack copy
+
+41/41 checks passed; 0 failed.
+exit: 0

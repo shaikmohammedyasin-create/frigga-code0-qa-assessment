@@ -1,0 +1,33 @@
+# Code0 authenticated session (VS Code Server 1.151.1, proot Ubuntu 24.04)
+# captured 2026-12-20T01:54:25Z
+
+## CodeZero output log (exthost5, signed-in session)
+01:35:53.855  build: 2.3.5+53 (944a9ce)
+01:35:53.916  startup: opened the chat
+01:35:57.404  panel: ignored "requestCommitProvider" because no repository is open in this window
+01:35:57.405  auth: checking (accounts=https://ai.frigga.cloud identity=https://auth.frigga.cloud/api/v1/identity)
+01:35:57.407  panel: ignored "ready" because no repository is open in this window
+01:35:57.524  discovery: 1 local repositories (1 with a remote) in 123ms
+01:36:04.564  update: none — Up to date, or waiting on the Marketplace.
+01:36:04.579  startup: the repository list is unavailable and no checkout is recorded here
+01:36:04.824  auth: authenticated
+01:36:04.828  discovery: cache cleared (user refreshed the files view)
+01:36:05.411  discovery: 1 local repositories (1 with a remote) in 461ms
+01:36:05.458  identity: signed in; organisation tier free
+01:36:07.979  probe FAILED after 2882ms: Error: Native CLI binary for linux-arm64 not found. Reinstall @anthropic-ai/claude-agent-sdk without --omit=optional, or set options.pathToClaudeCodeExecutable.
+01:40:16.070  discovery: 1 local repositories (1 with a remote) in 99ms
+
+## CodeZero output log (exthost8, after adding folder to workspace)
+01:50:47.216  build: 2.3.5+53 (944a9ce)
+01:50:47.278  startup: opened the chat
+01:50:48.856  panel: ignored "requestCommitProvider" because no repository is open in this window
+01:50:48.859  auth: checking (accounts=https://ai.frigga.cloud identity=https://auth.frigga.cloud/api/v1/identity)
+01:50:48.864  panel: ignored "ready" because no repository is open in this window
+01:50:49.033  discovery: 1 local repositories (1 with a remote) in 183ms
+01:50:52.800  update: none — Up to date, or waiting on the Marketplace.
+01:50:52.995  startup: the repository list is unavailable and no checkout is recorded here
+01:50:53.944  auth: authenticated
+01:50:53.948  discovery: cache cleared (user refreshed the files view)
+01:50:54.868  discovery: 1 local repositories (1 with a remote) in 761ms
+01:50:55.099  identity: signed in; organisation tier free
+01:50:55.446  probe FAILED after 1205ms: Error: Native CLI binary for linux-arm64 not found. Reinstall @anthropic-ai/claude-agent-sdk without --omit=optional, or set options.pathToClaudeCodeExecutable.

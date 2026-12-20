@@ -1,0 +1,28 @@
+Environment snapshot - collected 2026-12-20T00:54:04Z (2026-12-20 06:24 IST)
+
+== uname ==
+Linux localhost 6.6.118-android15-8-gc4127a25dcf3-ab15863337-4k #1 SMP PREEMPT Wed Jul 15 13:58:53 UTC 2026 aarch64 Android
+== arch ==
+aarch64
+== cpus ==
+8
+== memory ==
+MemTotal:        7439100 kB
+MemAvailable:    2022224 kB
+== android ==
+Android release: 16
+Device model: RMX5116
+== node toolchain ==
+v26.13.1
+12.2.3
+git version 2.56.1
+Python 3.14.10
+== vscode / code0 ==
+code not found
+code-server not found
+ls: cannot access '/data/user/0/ai.antialp/files/home/.vscode': No such file or directory
+ls: cannot access '/data/user/0/ai.antialp/files/home/.vscode-server': No such file or directory
+== network ==
+github.com HTTP 200 in 0.826940s
+== disk ==
+/dev/block/dm-75 102G  74G   28G  73% /data/user/0
