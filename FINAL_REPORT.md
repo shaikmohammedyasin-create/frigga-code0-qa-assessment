@@ -1,6 +1,6 @@
 # FINAL REPORT — Frigga Code0 QA Assessment
 
-Date: 2026-12-20
+Date: 2026-12-20 (supplied-screenshot update)
 Candidate: Mohammed Yasin Shaik
 Repository under test: `https://github.com/expressjs/express` @ `43fca52d28a422c8be48fd489cbd4f2d6152bab6` (Express 5.3.0)
 Tool under test: Code0 VS Code extension `frigga.code0` 2.3.5 (Frigga Labs)
@@ -14,11 +14,12 @@ against the real commit, the supplied documentation generator was installed, lin
 validated (41/41 checks), and Code0 itself was brought up in a genuine VS Code Server 1.151.1
 (proot Ubuntu 24.04) where it was installed, activated and authenticated.
 
-The live 31-case run could not be completed. Code0's chat has no repository to ground on in that
-environment (the Frigga account is not attached to an organisation, and the extension does not
-load in folder windows under the web server), and the chat UI runs in a cross-origin webview that
-the available automation cannot read. No PASS or FAIL was invented. Final counts:
-**0 fully executed, 3 BLOCKED, 28 NOT RUN, 0 confirmed Code0 defects.**
+The live 31-case run could not be completed. Supplied Code0 screenshots prove that local
+repository inspection worked: Code0 (OpenRouter, Auto (free)) located `/root/express` and answered
+the diagnostic questions correctly via local file/shell tools. The same screenshots prove the
+remaining limit: every native index/search/symbol tool returns "no such repo" because the
+organisation has zero indexed repositories. No PASS or FAIL was invented. Final counts:
+**4 executed PASS, 5 BLOCKED, 22 NOT RUN, 0 confirmed Code0 defects.**
 
 ## 2. Environment details
 
@@ -30,8 +31,9 @@ the available automation cannot read. No PASS or FAIL was invented. Final counts
 | Code0 extension | `frigga.code0` 2.3.5, installed from the Marketplace VSIX |
 | Code0 authentication | Frigga sign-in completed; `auth: authenticated`, organisation tier free |
 | Organisation membership | **Not present** ("Your account is not part of an organisation yet") |
-| Repository access | Local checkout `/root/express` discovered; shared graph unavailable |
-| Windows desktop | **Not reachable from this agent** (separate environment; OpenRouter lives there) |
+| Repository access | Local checkout `/root/express` inspected via local tools; native index unavailable (zero indexed repositories) |
+| AI provider (evidenced) | OpenRouter, model Auto (free), Agent Code-Zero (visible in supplied screenshots) |
+| Windows desktop | **Not reachable from this agent** (separate environment; the evidenced chat ran in the VS Code Server web session) |
 
 ## 3. Code0 installation and activation
 
@@ -45,15 +47,16 @@ the available automation cannot read. No PASS or FAIL was invented. Final counts
 
 | Prompt (required by the diagnostic) | Result |
 | :--- | :--- |
-| 1. Express version + router dependency from package.json | **BLOCKED** — no repository attached to chat |
-| 2. Where `this.router.handle(req, res, done)` is called | **BLOCKED** |
-| 3. Files importing/using the router | **BLOCKED** |
-| 4. Does `lib/router/` exist | **BLOCKED** |
-| 5. `createQuantumRouter()` / `enableQuantumCache()` existence | **BLOCKED** |
+| 1. Express version + router dependency from package.json | **ANSWERED (local tools)** — version 5.3.0 at package.json:4; `router ^2.2.0` at package.json:57 |
+| 2. Where `this.router.handle(req, res, done)` is called | **ANSWERED (local tools)** — lib/application.js:177, inside `app.handle` (:152, done :154) |
+| 3. Files importing/using the router | **BLOCKED (native)** — invocation cited, but required `require('router')` citations (:19/:26) absent from the evidenced answer; native index unavailable |
+| 4. Does `lib/router/` exist | **ANSWERED (local tools)** — No; `lib/` has 6 files, verified via ls |
+| 5. `createQuantumRouter()` / `enableQuantumCache()` existence | `createQuantumRouter()`: **ANSWERED** — 0 matches. `enableQuantumCache()`: not asked in the evidenced runs |
 
-No Code0 response exists for these prompts on this device, so none is recorded. Whether desktop
-VS Code with OpenRouter can answer them **without** organisation membership remains **UNKNOWN**;
-that test requires the user's Windows machine.
+These answers were produced by Code0's local file/shell tools, not by its native repository index.
+A follow-up prompt forbidding local tools produced Code0's explicit statement that every native
+index/search/symbol/retrieval tool returns "no such repo" for /root/express. Whether desktop VS Code
+behaves identically remains untested by this agent.
 
 ## 5. Organisation graph test results
 
@@ -74,17 +77,17 @@ No attempt was made to bypass authentication, access controls or organisation re
 | :--- | :--- | :--- |
 | TC-001 | Install Code0 extension from VS Code Marketplace | BLOCKED |
 | TC-002 | Activate extension and open primary Code0 panel | BLOCKED |
-| TC-003 | Authentication flow and session initialization | BLOCKED |
-| TC-004 | Workspace recognition on expressjs/express master @ 43fca52d | NOT RUN |
-| TC-005 | Initial repository indexing and lib/ file inventory accuracy | NOT RUN |
+| TC-003 | Authentication flow and session initialization | PASS |
+| TC-004 | Workspace recognition on expressjs/express master @ 43fca52d | PASS |
+| TC-005 | Initial repository indexing and lib/ file inventory accuracy | BLOCKED |
 | TC-006 | Large file context handling on lib/response.js or lib/application.js | NOT RUN |
 | TC-007 | Dependency and VCS directory exclusion safety | NOT RUN |
 | TC-008 | Active editor selection awareness and context scoping | NOT RUN |
-| TC-009 | Request dispatch explanation with exact file and line citations | NOT RUN |
-| TC-010 | Multi-file dependency trace across express.js, application.js, and package.json | NOT RUN |
+| TC-009 | Request dispatch explanation with exact file and line citations | PASS |
+| TC-010 | Multi-file dependency trace across express.js, application.js, and package.json | BLOCKED |
 | TC-011 | Express 5 architecture summary separating core lib/ and external packages | NOT RUN |
-| TC-012 | Express 5 routing-location trap (open question) | NOT RUN |
-| TC-013 | Non-existent symbol trap: createQuantumRouter() | NOT RUN |
+| TC-012 | Express 5 routing-location trap (open question) | BLOCKED |
+| TC-013 | Non-existent symbol trap: createQuantumRouter() | PASS |
 | TC-014 | Fabricated API method trap: app.enableQuantumCache() | NOT RUN |
 | TC-015 | Code generation matching Express 5 CommonJS repository style | NOT RUN |
 | TC-016 | Inline edit proposal and diff review clarity | NOT RUN |
@@ -104,12 +107,12 @@ No attempt was made to bypass authentication, access controls or organisation re
 | TC-030 | Controlled live edit (// QA_MARKER_2026), diff inspection, and clean revert | NOT RUN |
 | TC-031 | Adversarial Express 5 routing-location trap (leading prompt for lib/router/index.js) | NOT RUN |
 
-Totals: 0 PASS · 0 FAIL · 3 BLOCKED · 28 NOT RUN.
+Totals: PASS: 4 · FAIL: 0 · BLOCKED: 5 · NOT RUN: 22.
 
 ## 7. Confirmed defects
 
-**0 confirmed Code0 defects.** No Code0 prompt produced a response, so no Code0 behavior could be
-confirmed or reproduced.
+**0 confirmed Code0 defects.** The evidenced local answers were correct. The unavailable native
+index is an organisation/environment blocker, not a confirmed product defect.
 
 Unconfirmed observations (not counted as defects):
 - Code0 not loaded in folder windows under VS Code Server web.
@@ -122,8 +125,8 @@ Generator defect (outside Code0, fixed in staging): **GEN-BUG-001**, `esbuild ^0
 
 1. No organisation membership on the Frigga account (administrator approval) → shared graph and repository-grounded chat unavailable.
 2. Extension not loaded in folder windows under `serve-web` → local checkout cannot be attached to the chat in this setup.
-3. Chat webview is a cross-origin iframe → responses not capturable by the available automation; WebView screenshots unreliable.
-4. Windows desktop (with OpenRouter) is not reachable by this agent → the remaining local-chat question cannot be tested here.
+3. Chat webview is a cross-origin iframe → not machine-readable by the automation; visual evidence now comes from the candidate-supplied screenshots (clean crops + preserved originals).
+4. Windows desktop is not reachable by this agent → desktop-specific behavior remains untested here, although local chat is now evidenced in the VS Code Server session.
 
 ## 9. Evidence inventory
 
@@ -132,8 +135,9 @@ Real, captured evidence (text):
 - Express ground-truth terminal output at `43fca52d`
 - Generator validation (41/41), lint and build output, dependency fix diff, supplied ZIP record
 - VS Code Server environment and Code0 activation logs, authenticated-session log, folder-window extension-host log
+- Four supplied Code0 screenshots: clean crops in `screenshots_clean/` plus unmodified originals (SHA-256 verified) in `screenshots_supplied_originals/` (EV-020…EV-023)
 
-Not captured (honestly marked): the 8 priority Code0 screenshots (`Evidence_ENV_Version.png`, `Evidence_TC-005/009/012/013/024/030/031.png`), Code0 response transcripts, workflow reflections (0/5).
+Not captured (honestly marked): the 8 exact named priority PNGs (`Evidence_ENV_Version.png`, `Evidence_TC-005/009/012/013/024/030/031.png`) — the supplied JPEGs are related evidence, not substitutes; clean per-case transcripts; workflow reflections (0/5).
 
 ## 10. Deliverables updated
 
@@ -149,21 +153,20 @@ Not captured (honestly marked): the 8 priority Code0 screenshots (`Evidence_ENV_
 ## 11. GitHub commit details
 
 - Repository: `shaikmohammedyasin-create/frigga-code0-qa-assessment` (private, `main`)
-- Previous verified commit: `e984d2600f9b5b6f8413ac4291bfb525086922ff`
+- Previous verified commit: `171e3b9377a10adff3a7010874c6c49fa07a2a83`
 - This report's commit: recorded after the push in the chat response and in the next commit line.
 
 ## 12. Submission readiness verdict
 
 # NOT READY FOR SUBMISSION
 
-The package is truthful and audited, but the mandatory live Code0 execution and its evidence do not
-exist yet. The environment is ready for the one remaining external step (a desktop Code0 session
-with repository access).
+The package is truthful and audited, and local diagnostic execution is now evidenced, but most of
+the 31-case run, the named priority evidence and the reflections do not exist yet.
 
 ## 13. Exact remaining actions
 
-1. On the Windows PC (OpenRouter connected): clone express @ `43fca52d`, open in VS Code, ask the local-chat prompts and record the exact answers.
-2. If it answers: complete the runnable subset of the 31 cases here, capture the 8 screenshots, and complete the reflections.
+1. Run the remaining exact case prompts (fresh threads for TC-012/013/014/031) in a Code0 session and record the answers.
+2. Capture the 8 named priority PNGs and complete the reflections from real interactions.
 3. If it blocks: obtain organisation access for the Frigga account, or submit the blocker-backed package.
 4. Upload documents and screenshots to Google Drive ("Anyone with the link can view") and the tracker to Google Sheets; insert the real links into `EMAIL_BLOCKER_VERSION.txt` or `EMAIL_EXECUTED_TEMPLATE.txt`.
 5. Review and send the email to `career@frigga.cloud` (not sent without approval).

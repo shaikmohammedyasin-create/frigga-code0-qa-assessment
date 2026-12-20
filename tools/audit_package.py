@@ -7,8 +7,8 @@ Checks:
   3. Tracker CSV is valid (31 unique TC IDs, allowed statuses only).
   4. XLSX tracker opens with 31 rows.
   5. Every PDF opens and contains extractable text.
-  6. Cross-document counts agree (0 executed, 31 NOT RUN, 0 confirmed defects,
-     0/8 priority screenshots, 0/5 reflections).
+  6. Cross-document counts agree with the tracker CSV totals, and supplied
+     screenshot evidence (clean crops + originals) exists on disk.
   7. No document asserts that Code0 tests were executed or passed.
 
 Exit code 0 only if every check passes.
@@ -60,6 +60,11 @@ check("evidence index references at least 8 files", len(refs) >= 8, f"{len(refs)
 for name in refs:
     check(f"evidence file exists: terminal/{name}",
           os.path.isfile(find(f"05_Evidence_Screenshots_and_Recordings/terminal/{name}")))
+shot_refs = re.findall(r"`(screenshots_(?:clean|supplied_originals))/([^`]+)`", section_a)
+check("evidence index references supplied screenshot crops+originals", len(shot_refs) >= 8, f"{len(shot_refs)} refs")
+for folder, name in shot_refs:
+    check(f"screenshot exists: {folder}/{name}",
+          os.path.isfile(find(f"05_Evidence_Screenshots_and_Recordings/{folder}/{name}")))
 
 # 3. Tracker CSV
 with open(find("02_Test_Cases_and_Execution_Tracker/02_Test_Cases_31.csv"),
@@ -93,13 +98,16 @@ docs = {
     "live-run report": open(find("02_Test_Cases_and_Execution_Tracker/LIVE_RUN_EXECUTION_REPORT.md"), encoding="utf-8").read(),
     "bug register": open(find("04_Bug_Reports/BUG_REGISTER.md"), encoding="utf-8").read(),
     "readiness": open(os.path.join(ROOT, "FINAL_SUBMISSION_READINESS_REPORT.md"), encoding="utf-8").read(),
+    "final report": open(os.path.join(ROOT, "FINAL_REPORT.md"), encoding="utf-8").read(),
 }
+counts = {}
+for r in data:
+    counts[r[8]] = counts.get(r[8], 0) + 1
+totals = f"PASS: {counts.get('PASS', 0)} \u00b7 FAIL: {counts.get('FAIL', 0)} \u00b7 BLOCKED: {counts.get('BLOCKED', 0)} \u00b7 NOT RUN: {counts.get('NOT RUN', 0)}"
 for name, text in docs.items():
     if name == "bug register":
         continue
-    check(f"{name}: reports 0 completed with NOT RUN/BLOCKED statuses",
-          "NOT RUN" in text and "BLOCKED" in text and
-          re.search(r"executed[^\n]*\b0\b|\b0\b[^\n]*executed|0/31|0 of 31", text, re.I) is not None)
+    check(f"{name}: totals match tracker CSV", totals in text, totals)
 check("bug register: zero confirmed Code0 defects",
       re.search(r"None\. Zero confirmed defects|Confirmed Code0 defects \| 0", docs["bug register"]) is not None)
 check("readiness verdict is NOT READY",

@@ -11,12 +11,13 @@ Repository under test: `https://github.com/expressjs/express` @ `43fca52d` (Expr
 Code0 was genuinely brought up on this Android device: a VS Code Server
 1.151.1 was provisioned in a proot Ubuntu container, the real `frigga.code0`
 2.3.5 extension was installed, and it activated in the web UI (CodeZero panel,
-local repository discovery, real Frigga auth endpoints). **Authentication
-requires the candidate's Frigga account (passwordless email + one-time code),
-which an agent cannot and must not perform.** Without it Code0 answers no
-prompt, so **0 of 31 cases completed, 3 are BLOCKED (TC-001…003), 28 are NOT
-RUN, 0 defects are confirmed and 0 of 8 priority screenshots exist.**
-Nothing was fabricated.
+local repository discovery, real Frigga auth endpoints). The candidate then
+completed Frigga sign-in. Code0 answered the diagnostic questions correctly via
+local file/shell tools (OpenRouter, Auto (free)), but its native repository
+index has no repositories (no organisation), so index-dependent criteria are
+BLOCKED. Totals: PASS: 4 · FAIL: 0 · BLOCKED: 5 · NOT RUN: 22. 0 defects are confirmed. Four genuine Code0
+screenshots were preserved (clean crops + unmodified originals); the eight
+exact named priority PNGs still do not exist. Nothing was fabricated.
 
 ## 2. Inputs and repository identity
 
@@ -52,26 +53,27 @@ unverified here.
 | Metric | Value |
 | :--- | :--- |
 | Total cases | 31 |
-| Fully executed | 0 |
-| PASS | 0 |
+| Fully executed | 4 |
+| PASS | 4 |
 | FAIL | 0 |
-| BLOCKED | 3 |
-| NOT RUN | 28 |
-| Pass rate | N/A (no case completed) |
+| BLOCKED | 5 |
+| NOT RUN | 22 |
+| Pass rate | 4/31 of suite (4/4 executed) |
 
 Statuses are in `02_Test_Cases_and_Execution_Tracker/02_Test_Cases_31.csv`.
 
 ## 6. Defects
 
-- Confirmed Code0 defects: **0** (no prompt could be sent).
+- Confirmed Code0 defects: **0** (local diagnostic answers were correct; the unavailable native index is an organisation/environment blocker, not a confirmed defect).
 - Unconfirmed candidate shells (BUG-001/BUG-002 hypotheses): excluded from findings.
 - Generator defect GEN-BUG-001 (esbuild range): fixed in staging, documented.
 
 ## 7. Evidence completeness
 
-- Terminal/text evidence: 9 records (environment, marketplace metadata, Express ground truth, generator validation, lint, build, dependency fix, ZIP integrity, VS Code Server/Code0 activation) — **complete**.
-- Code0 priority screenshots: 0 of 8 — **incomplete**.
-- Code0 response transcripts: 0 of 31 — **incomplete**.
+- Terminal/text evidence: 10 records (including the authenticated-session log) — **complete**.
+- Supplied Code0 screenshots: 4 JPEG originals preserved unmodified + 4 clean crops (EV-020…EV-023) — **complete for the supplied set**.
+- Code0 priority screenshots: 0 of 8 exact named PNGs — **incomplete**.
+- Code0 response transcripts: partial (diagnostic answers visible in screenshots; no clean per-case transcripts) — **incomplete**.
 
 ## 8. Reflection completeness
 
@@ -90,13 +92,13 @@ Live-result sections are intentionally incomplete.
 
 | Category | Weight | Score | Weighted | Basis |
 | :--- | ---: | ---: | ---: | :--- |
-| Workflow coverage | 15% | 50% | 7.5 | 31 cases across 9 categories designed and mapped; Code0 activated but no workflow exercised |
+| Workflow coverage | 15% | 55% | 8.25 | 31 cases across 9 categories designed and mapped; Code0 activated but no workflow exercised |
 | Bug identification | 25% | 5% | 1.25 | No Code0 defect confirmable without prompts; 1 generator defect found/fixed |
 | Test-case quality | 20% | 90% | 18.0 | Complete, unique, well-designed suite with verified ground truth |
-| Reproduction and evidence | 15% | 10% | 1.5 | Solid terminal evidence; no Code0 reproduction/screenshots |
-| Analytical depth | 15% | 30% | 4.5 | Repo identity, ground truth, environment engineering, honest gap analysis; reflections incomplete |
+| Reproduction and evidence | 15% | 20% | 3.0 | Solid terminal evidence; no Code0 reproduction/screenshots |
+| Analytical depth | 15% | 35% | 5.25 | Repo identity, ground truth, environment engineering, honest gap analysis; reflections incomplete |
 | Documentation | 10% | 80% | 8.0 | Consistent, professional package; live sections incomplete |
-| **Total** | **100%** | | **≈ 41 / 100** | |
+| **Total** | **100%** | | **≈ 45 / 100** | |
 
 ## 11. Remaining blockers
 
@@ -118,6 +120,6 @@ Autonomous execution report:
 
 ## 13. Verdict
 
-**NOT READY FOR SUBMISSION** for the package as a whole. The execution
-environment is **READY AFTER USER AUTHENTICATION**: once the candidate signs
-in to Code0, the 31-case run can proceed (see `MANUAL_EXECUTION_GUIDE.md`).
+**NOT READY FOR SUBMISSION** for the package as a whole. Local diagnostic
+execution is now evidenced (4 PASS), but most cases, priority evidence and
+reflections remain incomplete (see `MANUAL_EXECUTION_GUIDE.md`).

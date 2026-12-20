@@ -10,18 +10,19 @@ Tracker: `02_Test_Cases_31.csv` / `02_Test_Cases_31.xlsx`
 | Metric | Value |
 | :--- | :--- |
 | Test cases in suite | 31 (TC-001 … TC-031) |
-| Fully executed against Code0 | **0** |
-| PASS | 0 |
+| Fully executed against Code0 | **4** (TC-003, TC-004, TC-009, TC-013) |
+| PASS | 4 |
 | FAIL | 0 |
-| BLOCKED | **3** (TC-001, TC-002, TC-003) |
-| NOT RUN | **28** |
-| Pass rate | N/A — no test completed |
+| BLOCKED | **5** (TC-001, TC-002, TC-005, TC-010, TC-012) |
+| NOT RUN | **22** |
+| Pass rate | 4/31 of suite (4/4 executed) |
 | Confirmed Code0 defects | 0 |
-| Code0 responses recorded | 0 |
-| Priority screenshots captured | 0 of 8 |
+| Code0 responses recorded | Yes — diagnostic answers visible in supplied screenshots |
+| Priority screenshots captured | 0 of 8 exact named PNGs (4 supplied JPEG captures preserved) |
 
-No status was inflated: PASS/FAIL is only allowed after genuine execution,
-and no prompt-based Code0 interaction was possible.
+No status was inflated. Totals: PASS: 4 · FAIL: 0 · BLOCKED: 5 · NOT RUN: 22. PASS cases were answered by Code0
+via local file/shell tools in the VS Code Server chat (OpenRouter, Auto (free));
+they were not answered by the native repository index, which is unavailable.
 
 ## 2. What was actually achieved this run
 
@@ -99,7 +100,7 @@ session (proot Ubuntu, `frigga.code0` installed).
 ## 7. Integrity statement
 
 No test result, Code0 answer, screenshot, bug or evidence was invented. The
-statuses are exactly what the execution produced: 3 BLOCKED, 28 NOT RUN.
+statuses are exactly what the execution produced: PASS: 4 · FAIL: 0 · BLOCKED: 5 · NOT RUN: 22.
 
 ## 8. Update after the authenticated session (2026-12-20, later)
 
@@ -118,5 +119,32 @@ No prompt-based case could still run, because:
 - the local agent probe fails on arm64 ("Native CLI binary for linux-arm64 not
   found" for the Claude agent SDK).
 
-The status counts therefore remain: **0 fully executed, 3 BLOCKED, 28 NOT RUN,
-0 confirmed defects**. Evidence: `codezero_authenticated_session_log.txt`.
+That section predates the supplied screenshots. Section 9 below supersedes its
+counts.
+
+## 9. Screenshot update (2026-12-20, supplied captures)
+
+Four genuine Code0 screenshot files were preserved unmodified in
+`05_Evidence_Screenshots_and_Recordings/screenshots_supplied_originals/` (SHA-256
+verified), with cropped clean derivatives in `screenshots_clean/` (phone chrome
+and video overlay removed). Evidence records EV-020 to EV-023.
+
+**Local repository inspection succeeded.** Code0 (OpenRouter Auto (free)) located
+`/root/express` and answered the five diagnostic questions with citations that
+were re-verified against the checkout at `43fca52d`: version 5.3.0
+(package.json:4), router ^2.2.0 (package.json:57), `this.router.handle(req, res,
+done)` at lib/application.js:177 inside `app.handle` (:152, done at :154), no
+`lib/router/` (6 lib files), and `createQuantumRouter()` 0 matches.
+
+**Native Code0 tool execution also succeeded as a probe** and proved the limit:
+`code0__list_repositories` returned "No repositories are indexed for this
+organisation yet.", `code0__get_repo_overview` returned found:false
+(no-such-repo), and `code0__search_code` returned count 0. A follow-up prompt
+forbidding local tools produced Code0's explicit statement that every native
+index/search/symbol/retrieval tool returns "no such repo" for /root/express.
+
+Consistent classification (PASS: 4 · FAIL: 0 · BLOCKED: 5 · NOT RUN: 22):
+- PASS: TC-003 (authentication/composer), TC-004 (version/root), TC-009 (dispatch citation/context), TC-013 (createQuantumRouter absence) — via local tools.
+- BLOCKED: TC-001, TC-002 (activation/install criteria unmet in folder windows), TC-005, TC-010, TC-012 (native indexing unavailable; TC-010/TC-012 also missing required require citations).
+- NOT RUN: the remaining 22 cases (exact prompts not submitted).
+- Confirmed Code0 defects: still 0. The missing index is an organisation/environment blocker, not a confirmed product defect.

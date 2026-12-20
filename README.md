@@ -15,23 +15,24 @@ Quality assurance of the **Code0 VS Code extension** (`frigga.code0`) against
 | Metric | Value |
 | :--- | :--- |
 | Test cases | 31 (TC-001 … TC-031) |
-| Fully executed | **0** |
-| PASS | 0 |
+| Fully executed | **4** (TC-003, TC-004, TC-009, TC-013) |
+| PASS | 4 |
 | FAIL | 0 |
-| BLOCKED | 3 (TC-001, TC-002, TC-003) |
-| NOT RUN | 28 |
+| BLOCKED | 5 (TC-001, TC-002, TC-005, TC-010, TC-012) |
+| NOT RUN | 22 |
 | Confirmed Code0 defects | 0 |
 | Priority screenshots captured | 0 of 8 |
 | Workflow reflections completed | 0 of 5 |
 
 Code0 2.3.5 was installed, activated and authenticated in a genuine
 **VS Code Server 1.151.1** (web UI) running in a proot Ubuntu 24.04 container on an
-Android device. The 31 prompt-based cases could not be executed because the
-Frigga account is not attached to an organisation with repository access (so
-Code0's chat has no repository to ground on) and the extension does not load in
-folder windows under the web server. Nothing was fabricated to fill the gaps:
+Android device. Supplied Code0 screenshots prove local repository inspection
+worked (correct answers via local file/shell tools, OpenRouter Auto (free)),
+while every native index tool returned "no such repo" because the Frigga
+account has no organisation with indexed repositories. Index-dependent cases
+are therefore BLOCKED and the rest NOT RUN. Nothing was fabricated:
 placeholders such as `[FILL AFTER LIVE CODE0 TEST]` and `NOT CAPTURED` mark
-exactly what is missing.
+exactly what is still missing.
 
 ## What is in this repository
 

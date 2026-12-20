@@ -19,18 +19,21 @@ Repository Under Test
 
 Execution Summary
 - Code0 (frigga.code0 2.3.5) was installed, activated and authenticated in VS Code 1.151.1 in my test environment.
-- Test cases executed: 0 of 31
-- PASS: 0   FAIL: 0   BLOCKED: 3   NOT RUN: 28
+- Test cases executed: 4 of 31 (diagnostic local-inspection cases)
+- PASS: 4   FAIL: 0   BLOCKED: 5   NOT RUN: 22
 - Confirmed defects: 0
 
 Blocker
-Code0 could not answer prompts about the repository in my environment. My Frigga
-account is not yet attached to an organisation with repository access ("Your
-account is not part of an organisation yet"), so the shared repository graph was
-unavailable, and the extension did not load in folder windows under VS Code
-Server (web), so a local checkout could not be attached to the chat either.
-All 31 prompts are prepared and ready to run. No result was recorded that was
-not genuinely observed, and no test is reported as passed without execution.
+Code0 answered diagnostic questions correctly about the local Express checkout
+via its local file/shell tools (version, router dependency, dispatch line,
+lib/router absence, and a non-existent-symbol check). However, Code0's native
+repository index has no indexed repositories for my organisation ("No
+repositories are indexed for this organisation yet"; every index/search/symbol
+tool returns "no such repo"), because my Frigga account is not yet attached to
+an organisation with repository access. Cases whose acceptance criteria require
+the native index are therefore BLOCKED, and the remaining exact prompts were
+not run. No result was recorded that was not genuinely observed, and no test is
+reported as passed without execution.
 
 Observation for the Code0 team
 The organisation gate is shown as an informational dialog without an in-product

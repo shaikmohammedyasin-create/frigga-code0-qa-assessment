@@ -11,24 +11,27 @@ Repository under test: `https://github.com/expressjs/express` @ `43fca52d` (Expr
 
 # NOT READY FOR SUBMISSION
 
-The mandatory live Code0 execution, its evidence, and the workflow reflections
-are missing. What can be done without Code0 was completed and verified; nothing
-was fabricated to close the gap.
+Most of the mandatory live Code0 execution, its priority evidence, and the
+workflow reflections are still missing. Four diagnostic cases passed via local
+Code0 tools; the native repository index remains unavailable (no organisation).
+Nothing was fabricated to close the gap.
 
 ## 2. Actual test execution totals
 
 | Metric | Value |
 | :--- | :--- |
 | Test cases | 31 |
-| Fully executed | 0 |
-| PASS | 0 |
+| Fully executed | 4 |
+| PASS | 4 |
 | FAIL | 0 |
-| BLOCKED | 3 (TC-001, TC-002, TC-003) |
-| NOT RUN | 28 |
+| BLOCKED | 5 (TC-001, TC-002, TC-005, TC-010, TC-012) |
+| NOT RUN | 22 |
+
+Totals: PASS: 4 · FAIL: 0 · BLOCKED: 5 · NOT RUN: 22.
 
 ## 3. Pass rate
 
-**N/A** — no test completed (0/0). It must not be reported as 0% or 100%.
+4/31 of the suite (4/4 executed). PASS cases were local-tool answers, not native-index answers.
 
 ## 4. Defect count
 
@@ -40,9 +43,10 @@ was fabricated to close the gap.
 
 | Type | Have | Required | Status |
 | :--- | :---: | :---: | :--- |
-| Terminal/text evidence (real) | 9 | ≥1 | COMPLETE |
-| Code0 priority screenshots | 0 | 8 | **INCOMPLETE** |
-| Code0 response transcripts | 0 | 31 | **INCOMPLETE** |
+| Terminal/text evidence (real) | 10 | ≥1 | COMPLETE |
+| Supplied Code0 screenshots (clean crops + originals) | 4 files | ≥1 | COMPLETE (supplied set) |
+| Code0 priority screenshots (exact named PNGs) | 0 | 8 | **INCOMPLETE** |
+| Code0 response transcripts | Partial in screenshots | 31 | **INCOMPLETE** |
 
 ## 6. Reflection completeness
 
@@ -60,13 +64,13 @@ Live-result sections are intentionally unfilled.
 
 | Category | Weight | Score | Weighted |
 | :--- | ---: | ---: | ---: |
-| Workflow coverage | 15% | 50% | 7.5 |
+| Workflow coverage | 15% | 55% | 8.25 |
 | Bug identification | 25% | 5% | 1.25 |
 | Test-case quality | 20% | 90% | 18.0 |
-| Reproduction and evidence | 15% | 10% | 1.5 |
-| Analytical depth | 15% | 30% | 4.5 |
+| Reproduction and evidence | 15% | 20% | 3.0 |
+| Analytical depth | 15% | 35% | 5.25 |
 | Documentation | 10% | 80% | 8.0 |
-| **Total** | **100%** | | **≈ 41 / 100** |
+| **Total** | **100%** | | **≈ 45 / 100** |
 
 ## 9. Remaining blockers
 
