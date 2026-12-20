@@ -92,7 +92,7 @@ observation · verification status.
 ### EV-020
 - **Test ID**: TC-004 / TC-009 / TC-013 (local inspection, tool trace)
 - **Filename**: `screenshots_clean/Screenshot_2026-12-20-07-57-19-49_64ef5fc2000c1caa954c114bb372e1d5-clean.jpg` (cropped derivative; phone chrome/recents overlay removed)
-- **Original preserved**: `screenshots_supplied_originals/Screenshot_2026-12-20-07-57-19-49_64ef5fc2000c1caa954c114bb372e1d5.jpg` (SHA-256 `d3e2d5fb…a822`, unmodified)
+- **Original retained locally (not published in the public repo)**: `screenshots_supplied_originals/Screenshot_2026-12-20-07-57-19-49_64ef5fc2000c1caa954c114bb372e1d5.jpg` (SHA-256 `d3e2d5fb…a822`, unmodified; excluded from the public repository)
 - **Description**: Code0 chat tool trace (search/list/find/read commands) followed by the combined diagnostic answers.
 - **Actual observation**: Code0 located `/root/express` with local tools and answered version, router dependency, invocation line, lib/ inventory and createQuantumRouter absence; answers verified against the checkout.
 - **Verification status**: VERIFIED (clean crop + preserved original hash).
@@ -100,7 +100,7 @@ observation · verification status.
 ### EV-021
 - **Test ID**: TC-004 / TC-009 / TC-013 (local inspection, final answer)
 - **Filename**: `screenshots_clean/Screenshot_2026-12-20-07-57-27-04_64ef5fc2000c1caa954c114bb372e1d5-clean.jpg` (already-clean capture; recropped copy)
-- **Original preserved**: `screenshots_supplied_originals/Screenshot_2026-12-20-07-57-27-04_64ef5fc2000c1caa954c114bb372e1d5.jpg` (SHA-256 `5592be6d…7da`, unmodified)
+- **Original retained locally (not published in the public repo)**: `screenshots_supplied_originals/Screenshot_2026-12-20-07-57-27-04_64ef5fc2000c1caa954c114bb372e1d5.jpg` (SHA-256 `5592be6d…7da`, unmodified; excluded from the public repository)
 - **Description**: Full Code0 answer to the five diagnostic questions, via local shell/file tools (OpenRouter, Auto (free), Agent Code-Zero).
 - **Actual observation**: Version 5.3.0 at package.json:4; router ^2.2.0 at package.json:57; this.router.handle at lib/application.js:177 inside app.handle (done at :154); no lib/router/ (6 lib files listed); createQuantumRouter() 0 matches. All verified true.
 - **Verification status**: VERIFIED.
@@ -108,7 +108,7 @@ observation · verification status.
 ### EV-022
 - **Test ID**: TC-005 / TC-010 / TC-012 (native index attempt)
 - **Filename**: `screenshots_clean/Screenshot_2026-12-20-07-59-09-48_64ef5fc2000c1caa954c114bb372e1d5-clean.jpg` (cropped derivative; video overlay removed)
-- **Original preserved**: `screenshots_supplied_originals/Screenshot_2026-12-20-07-59-09-48_64ef5fc2000c1caa954c114bb372e1d5.jpg` (SHA-256 `a6062654…790`, unmodified)
+- **Original retained locally (not published in the public repo)**: `screenshots_supplied_originals/Screenshot_2026-12-20-07-59-09-48_64ef5fc2000c1caa954c114bb372e1d5.jpg` (SHA-256 `a6062654…790`, unmodified; excluded from the public repository)
 - **Description**: Follow-up prompt forbidding local tools and requiring Code0 native indexing/search/symbol/retrieval only.
 - **Actual observation**: Every native index tool returned "no such repo" / "not an indexed repository" for /root/express; Code0 explicitly reported repository indexing unavailable and declined to answer without local tools.
 - **Verification status**: VERIFIED. Native-index-dependent criteria: BLOCKED.
@@ -116,7 +116,7 @@ observation · verification status.
 ### EV-023
 - **Test ID**: TC-001 / TC-002 / TC-003 (activation and native tool execution)
 - **Filename**: `screenshots_clean/Screenshot_2026-12-20-08-04-00-68_3ad57bbbda495577211bac9c8a1dda4c-clean.jpg` (cropped derivative; browser bar/overlay removed)
-- **Original preserved**: `screenshots_supplied_originals/Screenshot_2026-12-20-08-04-00-68_3ad57bbbda495577211bac9c8a1dda4c.jpg` (SHA-256 `3dec0015…c4c4f74`, unmodified)
+- **Original retained locally (not published in the public repo)**: `screenshots_supplied_originals/Screenshot_2026-12-20-08-04-00-68_3ad57bbbda495577211bac9c8a1dda4c.jpg` (SHA-256 `3dec0015…c4c4f74`, unmodified; excluded from the public repository)
 - **Description**: Phase One environment evidence: native Code0 tool execution results table.
 - **Actual observation**: code0__list_repositories → "No repositories are indexed for this organisation yet."; get_repo_overview → found:false, reason no-such-repo; search_code(router) → count 0; /root/express cloned=false, not indexed, not connected to the graph.
 - **Verification status**: VERIFIED.
@@ -149,6 +149,6 @@ produce them properly; none are substituted or simulated.
 | Category | Captured | Required | Status |
 | :--- | :---: | :---: | :--- |
 | Terminal/text evidence | 10 | ≥1 | COMPLETE |
-| Supplied Code0 screenshots (clean crops + preserved originals) | 4 files (3 themes) | ≥1 | COMPLETE (supplied set) |
+| Supplied Code0 screenshots (clean crops published; originals retained locally, not published) | 4 clean crops (3 themes) | ≥1 | COMPLETE (supplied set) |
 | Code0 priority screenshots | 0 | 8 | **INCOMPLETE** |
 | Code0 response transcripts | 0 | 31 | **INCOMPLETE** |

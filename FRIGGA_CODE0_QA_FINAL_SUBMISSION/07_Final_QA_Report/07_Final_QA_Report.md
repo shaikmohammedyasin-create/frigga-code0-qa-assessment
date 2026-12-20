@@ -16,7 +16,8 @@ completed Frigga sign-in. Code0 answered the diagnostic questions correctly via
 local file/shell tools (OpenRouter, Auto (free)), but its native repository
 index has no repositories (no organisation), so index-dependent criteria are
 BLOCKED. Totals: PASS: 4 · FAIL: 0 · BLOCKED: 5 · NOT RUN: 22. 0 defects are confirmed. Four genuine Code0
-screenshots were preserved (clean crops + unmodified originals); the eight
+screenshots were published as clean crops (originals retained locally, not
+published); the eight
 exact named priority PNGs still do not exist. Nothing was fabricated.
 
 ## 2. Inputs and repository identity
@@ -71,7 +72,7 @@ Statuses are in `02_Test_Cases_and_Execution_Tracker/02_Test_Cases_31.csv`.
 ## 7. Evidence completeness
 
 - Terminal/text evidence: 10 records (including the authenticated-session log) — **complete**.
-- Supplied Code0 screenshots: 4 JPEG originals preserved unmodified + 4 clean crops (EV-020…EV-023) — **complete for the supplied set**.
+- Supplied Code0 screenshots: 4 clean crops published (originals retained locally, SHA-256 verified; EV-020…EV-023) — **complete for the supplied set**.
 - Code0 priority screenshots: 0 of 8 exact named PNGs — **incomplete**.
 - Code0 response transcripts: partial (diagnostic answers visible in screenshots; no clean per-case transcripts) — **incomplete**.
 

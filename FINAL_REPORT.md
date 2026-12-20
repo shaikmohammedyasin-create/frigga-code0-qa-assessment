@@ -135,7 +135,7 @@ Real, captured evidence (text):
 - Express ground-truth terminal output at `43fca52d`
 - Generator validation (41/41), lint and build output, dependency fix diff, supplied ZIP record
 - VS Code Server environment and Code0 activation logs, authenticated-session log, folder-window extension-host log
-- Four supplied Code0 screenshots: clean crops in `screenshots_clean/` plus unmodified originals (SHA-256 verified) in `screenshots_supplied_originals/` (EV-020…EV-023)
+- Four supplied Code0 screenshots: clean crops published in `screenshots_clean/`; unmodified originals retained locally outside the public repository (SHA-256 verified; EV-020…EV-023)
 
 Not captured (honestly marked): the 8 exact named priority PNGs (`Evidence_ENV_Version.png`, `Evidence_TC-005/009/012/013/024/030/031.png`) — the supplied JPEGs are related evidence, not substitutes; clean per-case transcripts; workflow reflections (0/5).
 

@@ -60,11 +60,15 @@ check("evidence index references at least 8 files", len(refs) >= 8, f"{len(refs)
 for name in refs:
     check(f"evidence file exists: terminal/{name}",
           os.path.isfile(find(f"05_Evidence_Screenshots_and_Recordings/terminal/{name}")))
-shot_refs = re.findall(r"`(screenshots_(?:clean|supplied_originals))/([^`]+)`", section_a)
-check("evidence index references supplied screenshot crops+originals", len(shot_refs) >= 8, f"{len(shot_refs)} refs")
+shot_refs = re.findall(r"`(screenshots_clean)/([^`]+)`", section_a)
+check("evidence index references published clean screenshot crops", len(shot_refs) >= 4, f"{len(shot_refs)} refs")
 for folder, name in shot_refs:
     check(f"screenshot exists: {folder}/{name}",
           os.path.isfile(find(f"05_Evidence_Screenshots_and_Recordings/{folder}/{name}")))
+import subprocess as _sp
+_tracked = _sp.run(["git", "ls-files"], cwd=ROOT, capture_output=True, text=True).stdout
+check("public repo contains no unedited original screenshots",
+      "screenshots_supplied_originals/" not in _tracked)
 
 # 3. Tracker CSV
 with open(find("02_Test_Cases_and_Execution_Tracker/02_Test_Cases_31.csv"),

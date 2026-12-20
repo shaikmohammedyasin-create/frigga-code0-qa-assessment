@@ -124,9 +124,9 @@ counts.
 
 ## 9. Screenshot update (2026-12-20, supplied captures)
 
-Four genuine Code0 screenshot files were preserved unmodified in
-`05_Evidence_Screenshots_and_Recordings/screenshots_supplied_originals/` (SHA-256
-verified), with cropped clean derivatives in `screenshots_clean/` (phone chrome
+Four genuine Code0 screenshot files exist: the unmodified originals are retained
+locally on the device (SHA-256 verified, excluded from the public repository),
+and cropped clean derivatives are published in `screenshots_clean/` (phone chrome
 and video overlay removed). Evidence records EV-020 to EV-023.
 
 **Local repository inspection succeeded.** Code0 (OpenRouter Auto (free)) located
